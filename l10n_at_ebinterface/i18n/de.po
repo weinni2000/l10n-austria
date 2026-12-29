@@ -1,0 +1,592 @@
+# Copyright 2026 ffriedolin
+# License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
+# Translation of Odoo Server.
+# Module: l10n_at_ebinterface
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de\n"
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "'%(partner)s' has another VAT number than the supplier in the XML (%(vat)s)."
+msgstr "„%(partner)s“ hat eine andere UID-Nummer als der Lieferant im XML (%(vat)s)."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "'%(partner)s' was only found by email or name. If it is the supplier, enter the VAT number of the XML there (%(vat)s)."
+msgstr "„%(partner)s“ wurde nur über E-Mail oder Namen gefunden. Ist es der richtige Lieferant, tragen Sie dort die UID-Nummer aus dem XML ein (%(vat)s)."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "'%(tax)s' on '%(line)s' is a tax for intra-Community acquisitions, but the XML states 0%% VAT (%(category)s). Check the tax."
+msgstr "„%(tax)s“ bei „%(line)s“ ist eine Steuer für innergemeinschaftliche Erwerbe, im XML steht aber 0 %% USt (%(category)s). Prüfen Sie die Steuer."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "According to the XML, no payment is expected."
+msgstr "Laut XML ist keine Zahlung vorgesehen."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface.py:0
+msgid "Add at least one invoice line."
+msgstr "Die Rechnung braucht mindestens eine Zeile."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "Additional taxes subject to VAT require manual accounting review."
+msgstr "Zusätzliche Abgaben, auf die USt anfällt: bitte von Hand prüfen."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "Below-the-line items affect the payable amount and require manual accounting review."
+msgstr "Posten unter der Rechnungssumme ändern den Zahlbetrag: bitte von Hand prüfen."
+
+#. module: l10n_at_ebinterface
+#: model_terms:ir.ui.view,arch_db:l10n_at_ebinterface.view_move_form
+msgid "Check this bill before posting, see the messages of the ebInterface import in the chatter."
+msgstr "Prüfen Sie diese Rechnung vor dem Buchen, siehe die Meldungen zum ebInterface-Import im Verlauf."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface.py:0
+msgid "Complete the invoicing address of %(partner)s (name, street, postal code, city and country)."
+msgstr "Ergänzen Sie die Rechnungsadresse von %(partner)s (Name, Straße, Postleitzahl, Ort und Land)."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "Could not apply '%s' to a line with a zero base."
+msgstr "„%s“ lässt sich nicht auf eine Zeile mit Betrag null anwenden."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_move_send.py:0
+msgid "Could not generate the ebInterface XML."
+msgstr "Das ebInterface-XML konnte nicht erstellt werden."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "Could not import supplier bank account: %s"
+msgstr "Das Bankkonto des Lieferanten konnte nicht übernommen werden: %s"
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "Currency '%s' is inactive."
+msgstr "Die Währung „%s“ ist nicht aktiv."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "Direct debit: the supplier collects the amount (date: %(date)s, mandate: %(mandate)s). Do not pay it by bank transfer."
+msgstr "Bankeinzug: Der Lieferant bucht den Betrag selbst ab (Datum: %(date)s, Mandat: %(mandate)s). Nicht überweisen."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "Early payment discount until %(date)s: %(discount)s"
+msgstr "Skonto bis %(date)s: %(discount)s"
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface.py:0
+msgid "Enter the invoicing company's VAT number."
+msgstr "Tragen Sie die UID-Nummer der eigenen Firma ein."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface.py:0
+msgid "Enter the invoicing company's email address."
+msgstr "Tragen Sie die E-Mail-Adresse der eigenen Firma ein."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface.py:0
+msgid "Export outside the EU"
+msgstr "Ausfuhrlieferung"
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "Foreign VAT: the supplier (%(supplier)s) charges %(rates)s%% VAT. VAT of another country is no input tax in %(country)s. Check the taxes of the lines before posting."
+msgstr "Ausländische Umsatzsteuer: Der Lieferant (%(supplier)s) verrechnet %(rates)s %% USt. Steuer eines anderen Landes ist keine Vorsteuer in %(country)s. Prüfen Sie vor dem Buchen die Steuern der Zeilen."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "Gross amount"
+msgstr "Bruttobetrag"
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "Imported electronic invoice (ebInterface %s)."
+msgstr "Elektronische Rechnung eingelesen (ebInterface %s)."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface.py:0
+msgid "Intra-Community supply"
+msgstr "Innergemeinschaftliche Lieferung"
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "Invoice allowance"
+msgstr "Abschlag auf die Rechnung"
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "Invoice charge"
+msgstr "Zuschlag auf die Rechnung"
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "Invoice line"
+msgstr "Rechnungszeile"
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "Multiple 0%% purchase taxes (%(category)s) on '%(line)s'. Select a tax from: %(candidates)s."
+msgstr "Mehrere Einkaufssteuern mit 0 %% (%(category)s) bei „%(line)s“. Wählen Sie eine davon: %(candidates)s."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "New bank account: the IBAN %(iban)s in the XML was not stored for '%(partner)s'. Before paying, confirm it with the supplier by a known phone number. If it is wrong, also delete it at the supplier."
+msgstr "Neue Bankverbindung: Die IBAN %(iban)s aus dem XML war bei „%(partner)s“ nicht hinterlegt. Fragen Sie vor dem Bezahlen beim Lieferanten nach, unter einer bekannten Telefonnummer. Ist sie falsch, löschen Sie sie auch beim Lieferanten."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "No amount could be determined for '%s'."
+msgstr "Für „%s“ war kein Betrag zu ermitteln."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "No purchase tax for %(rate)s%% (%(category)s) on '%(line)s'."
+msgstr "Keine Einkaufssteuer für %(rate)s %% (%(category)s) bei „%(line)s“ gefunden."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "No supplier was found for '%s'."
+msgstr "Zu „%s“ wurde kein Lieferant gefunden."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "Other invoice taxes require manual review."
+msgstr "Andere Steuern auf der Rechnung: bitte von Hand prüfen."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface.py:0
+msgid "Outside the scope of VAT"
+msgstr "Nicht steuerbar"
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "Paid by card according to the XML. Do not pay it again."
+msgstr "Laut XML mit Karte bezahlt. Nicht noch einmal bezahlen."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "Payable amount"
+msgstr "Zahlbetrag"
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "Refers to the document %(number)s of %(date)s."
+msgstr "Bezieht sich auf den Beleg %(number)s vom %(date)s."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface.py:0
+msgid "Reverse charge"
+msgstr "Übergang der Steuerschuld (Reverse Charge)"
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "Rounding difference (ebInterface)"
+msgstr "Rundungsdifferenz (ebInterface)"
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "Rounding difference of %(amount)s added for %(rate)s%% VAT."
+msgstr "Rundungsdifferenz von %(amount)s bei %(rate)s %% USt ergänzt."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface.py:0
+msgid "Select a bank account with a valid IBAN."
+msgstr "Wählen Sie ein Bankkonto mit gültiger IBAN."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface.py:0
+msgid "Set the invoice number and invoice date."
+msgstr "Es fehlt die Rechnungsnummer oder das Rechnungsdatum."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "Tax amount"
+msgstr "Steuerbetrag"
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "The IBAN %(iban)s in the XML is not trusted, and '%(partner)s' has other bank accounts. Before paying, confirm it with the supplier by a known phone number. Then activate 'Send Money' on the bank account, or delete it at the supplier if it is wrong."
+msgstr "Die IBAN %(iban)s aus dem XML ist nicht als vertrauenswürdig markiert, und „%(partner)s“ hat noch andere Bankkonten. Fragen Sie vor dem Bezahlen beim Lieferanten nach, unter einer bekannten Telefonnummer. Schalten Sie danach beim Bankkonto „Geld senden“ ein, oder löschen Sie es beim Lieferanten, wenn es falsch ist."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "The IBAN %(iban)s in the XML is not trusted. The bill keeps the confirmed account %(known)s of '%(partner)s'. Confirm the change with the supplier by a known phone number. Then activate 'Send Money' on the bank account of the XML and select it on the bill, or delete it at the supplier if it is wrong."
+msgstr "Die IBAN %(iban)s aus dem XML ist nicht als vertrauenswürdig markiert. Die Rechnung behält das bestätigte Konto %(known)s von „%(partner)s“. Fragen Sie beim Lieferanten nach, unter einer bekannten Telefonnummer. Schalten Sie danach beim Bankkonto aus dem XML „Geld senden“ ein und wählen Sie es auf der Rechnung aus, oder löschen Sie es beim Lieferanten, wenn es falsch ist."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "The IBAN %s in the XML is archived or belongs to another company. It was not used."
+msgstr "Die IBAN %s aus dem XML ist archiviert oder gehört zu einer anderen Firma. Sie wurde nicht verwendet."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "The XML has no payment reference. '%(reference)s' belonged to %(number)s and was removed."
+msgstr "Das XML enthält keine Zahlungsreferenz. „%(reference)s“ gehörte zu %(number)s und wurde entfernt."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "The payment reference '%s' of the draft is not in the XML. Check it before paying."
+msgstr "Die Zahlungsreferenz „%s“ des Entwurfs steht nicht im XML. Bitte vor dem Bezahlen prüfen."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "Unknown bank account: the IBAN %(iban)s in the XML is not stored for '%(partner)s'. The bill keeps the account %(known)s. Confirm the change with the supplier by a known phone number before you enter the new IBAN at the supplier and on the bill."
+msgstr "Unbekannte Bankverbindung: Die IBAN %(iban)s aus dem XML ist bei „%(partner)s“ nicht hinterlegt. Die Rechnung behält das Konto %(known)s. Fragen Sie beim Lieferanten nach, unter einer bekannten Telefonnummer, bevor Sie die neue IBAN beim Lieferanten und auf der Rechnung eintragen."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "According to the XML, nothing is left to pay. Do not pay the bill by bank transfer."
+msgstr "Laut XML ist nichts mehr zu zahlen. Die Rechnung nicht überweisen."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "The XML also states the IBAN %(iban)s, which is not stored for '%(partner)s'. The bill uses the confirmed account %(known)s."
+msgstr "Im XML steht auch die IBAN %(iban)s, die bei „%(partner)s“ nicht hinterlegt ist. Die Rechnung verwendet das bestätigte Konto %(known)s."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "The VAT breakdown differs from the invoice lines."
+msgstr "Die Steueraufstellung weicht von den Rechnungszeilen ab."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "The VAT in %(currency)s differs (XML: %(xml)s, Odoo: %(odoo)s)."
+msgstr "Die USt in %(currency)s weicht ab (XML: %(xml)s, Odoo: %(odoo)s)."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "The VAT of %(rate)s%% differs (XML: %(xml)s, Odoo: %(odoo)s)."
+msgstr "Die USt von %(rate)s %% weicht ab (XML: %(xml)s, Odoo: %(odoo)s)."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface.py:0
+msgid "The VAT rate on '%s' cannot be represented in ebInterface."
+msgstr "Der Steuersatz bei „%s“ lässt sich in ebInterface nicht darstellen."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "The VAT rates or categories of the lines differ from the VAT breakdown."
+msgstr "Steuersätze oder Steuerkategorien der Zeilen weichen von der Steueraufstellung ab."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "The XML states another payment method than a bank transfer (comment: %s)."
+msgstr "Im XML steht eine andere Zahlungsart als Überweisung (Bemerkung: %s)."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "The XML states the due date %(date)s. The payment term '%(term)s' of the supplier is kept."
+msgstr "Im XML steht die Fälligkeit %(date)s. Es bleibt bei der Zahlungsbedingung „%(term)s“ des Lieferanten."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "The amount of '%s' differs from quantity and price."
+msgstr "Der Betrag von „%s“ passt nicht zu Menge und Preis."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "The base quantity on '%s' is zero."
+msgstr "Die Basismenge bei „%s“ ist null."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_move.py:0
+msgid "The bill already has lines. To import the file, delete all lines, save and upload the file again."
+msgstr "Die Rechnung hat schon Zeilen. Um die Datei einzulesen, löschen Sie alle Zeilen, speichern Sie und laden Sie die Datei noch einmal hoch."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "The credit note has a negative amount. By the ebInterface rules it was imported as a bill to pay. Check whether the supplier meant a credit."
+msgstr "Die Gutschrift hat einen negativen Betrag. Nach den Regeln von ebInterface wurde sie als Rechnung zum Bezahlen eingelesen. Prüfen Sie, ob der Lieferant ein Guthaben gemeint hat."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_move.py:0
+msgid "The document type '%s' is not supported. Enter the bill by hand."
+msgstr "Die Belegart „%s“ wird nicht unterstützt. Erfassen Sie die Rechnung von Hand."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface.py:0
+msgid "The ebInterface VAT breakdown differs from the invoice."
+msgstr "Die Steueraufstellung für ebInterface weicht von der Rechnung ab."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_move.py:0
+msgid "The ebInterface file '%s' was not imported."
+msgstr "Die ebInterface-Datei „%s“ wurde nicht eingelesen."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_move.py:0
+msgid "The file is damaged. Ask the supplier for a new one."
+msgstr "Die Datei ist beschädigt. Lassen Sie sich vom Lieferanten eine neue schicken."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "The invoice has no VAT number of the recipient and is addressed to '%s'. Check whether it is for this company."
+msgstr "Auf der Rechnung fehlt die UID-Nummer des Empfängers, sie ist an „%s“ gerichtet. Prüfen Sie, ob sie für diese Firma ist."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "The invoice is addressed to another VAT number: %s"
+msgstr "Die Rechnung ist an eine andere UID-Nummer gerichtet: %s"
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "The invoice number is missing."
+msgstr "Die Rechnungsnummer fehlt."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface.py:0
+msgid "The line '%(line)s' has VAT at a zero rate."
+msgstr "Die Zeile „%(line)s“ hat einen Steuerbetrag bei 0 %% USt."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface.py:0
+msgid "The quantity on '%s' has more than four decimal places."
+msgstr "Die Menge bei „%s“ hat mehr als vier Dezimalstellen."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "The supplier '%s' of the draft was removed, it does not match the XML. Select the right supplier."
+msgstr "Der Lieferant „%s“ des Entwurfs wurde entfernt, er passt nicht zum XML. Wählen Sie den richtigen Lieferanten."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "The supplier marked this document as a copy. Check whether the original is already entered."
+msgstr "Der Lieferant hat diesen Beleg als Kopie gekennzeichnet. Prüfen Sie, ob das Original schon erfasst ist."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "The supplier requests manual processing."
+msgstr "Der Lieferant verlangt eine Bearbeitung von Hand."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "The supplier's IBAN is invalid."
+msgstr "Die IBAN des Lieferanten ist ungültig."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "The supplier's bank account has no IBAN."
+msgstr "Das Bankkonto des Lieferanten hat keine IBAN."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "This bill cancels %(number)s of %(date)s. If that is a bill in Odoo, this one replaces it: reverse the earlier one, do not pay both. If that is a credit note, this bill already balances it: do not reverse the credit note as well."
+msgstr "Diese Rechnung storniert %(number)s vom %(date)s. Ist das in Odoo eine Rechnung, tritt diese an ihre Stelle: die frühere stornieren, nicht beide bezahlen. Ist es eine Gutschrift, gleicht diese Rechnung sie schon aus: die Gutschrift nicht zusätzlich stornieren."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "This credit note cancels %(number)s of %(date)s. If that is a bill in Odoo, the credit note already balances it: do not reverse the bill as well. If that is an earlier credit note, this one replaces it: reverse the earlier one."
+msgstr "Diese Gutschrift storniert %(number)s vom %(date)s. Ist das in Odoo eine Rechnung, gleicht die Gutschrift sie schon aus: die Rechnung nicht zusätzlich stornieren. Ist es eine frühere Gutschrift, tritt diese an ihre Stelle: die frühere stornieren."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "Unknown currency '%s'."
+msgstr "Unbekannte Währung „%s“."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "Untaxed amount"
+msgstr "Nettobetrag"
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface.py:0
+msgid "VAT exemption"
+msgstr "Steuerbefreiung"
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "VAT of %(rate)s%% adjusted by %(amount)s to the XML. After a change of accounts, prices or taxes of the lines, Odoo computes it again: then correct the VAT amount by hand."
+msgstr "USt von %(rate)s %% um %(amount)s an das XML angepasst. Ändern Sie danach Konto, Preis oder Steuer einer Zeile, rechnet Odoo sie neu: Dann den Steuerbetrag von Hand berichtigen."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_move.py:0
+msgid "advance payment invoice"
+msgstr "Anzahlungsrechnung"
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "ebInterface %(version)s XSD validation: %(error)s"
+msgstr "Die Datei entspricht nicht dem Schema von ebInterface %(version)s: %(error)s"
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_move.py:0
+msgid "ebInterface %s is not supported, only 6.0 and 6.1. Enter the bill by hand."
+msgstr "ebInterface %s wird nicht unterstützt, nur 6.0 und 6.1. Erfassen Sie die Rechnung von Hand."
+
+#. module: l10n_at_ebinterface
+#: model:ir.model,name:l10n_at_ebinterface.model_account_edi_xml_ebinterface
+#: model:ir.model.fields.selection,name:l10n_at_ebinterface.selection__res_partner__invoice_edi_format__ebinterface_6p1
+msgid "ebInterface 6.1 (Austria)"
+msgstr "ebInterface 6.1 (Österreich)"
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface.py:0
+msgid "ebInterface 6.1 XSD validation: %s"
+msgstr "Prüfung gegen das Schema von ebInterface 6.1: %s"
+
+#. module: l10n_at_ebinterface
+#: model:ir.model.fields,field_description:l10n_at_ebinterface.field_account_bank_statement_line__l10n_at_ebi_xml_id
+#: model:ir.model.fields,field_description:l10n_at_ebinterface.field_account_move__l10n_at_ebi_xml_id
+msgid "ebInterface Attachment"
+msgstr "ebInterface-Anhang"
+
+#. module: l10n_at_ebinterface
+#: model:ir.model.fields,field_description:l10n_at_ebinterface.field_account_bank_statement_line__l10n_at_ebi_requires_review
+#: model:ir.model.fields,field_description:l10n_at_ebinterface.field_account_move__l10n_at_ebi_requires_review
+msgid "ebInterface Import Requires Review"
+msgstr "ebInterface-Import zu prüfen"
+
+#. module: l10n_at_ebinterface
+#: model:ir.model.fields,field_description:l10n_at_ebinterface.field_account_bank_statement_line__l10n_at_ebi_xml_file
+#: model:ir.model.fields,field_description:l10n_at_ebinterface.field_account_move__l10n_at_ebi_xml_file
+msgid "ebInterface XML File"
+msgstr "ebInterface-XML-Datei"
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface.py:0
+msgid "ebInterface does not support early payment discounts with VAT reduction at invoicing."
+msgstr "ebInterface unterstützt kein Skonto, bei dem die USt schon bei der Rechnungsstellung gekürzt wird."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface.py:0
+msgid "ebInterface requires a single percentage VAT per line. Check the taxes on '%s'."
+msgstr "ebInterface verlangt je Zeile genau eine USt in Prozent. Prüfen Sie die Steuern bei „%s“."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface_import.py:0
+msgid "ebInterface totals differ for %(label)s (XML: %(xml)s, Odoo: %(odoo)s)."
+msgstr "%(label)s weicht ab (XML: %(xml)s, Odoo: %(odoo)s)."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_edi_xml_ebinterface.py:0
+msgid "ebInterface totals support at most two decimal places."
+msgstr "Summen haben in ebInterface höchstens zwei Dezimalstellen."
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_move.py:0
+msgid "final settlement"
+msgstr "Schlussrechnung"
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_move.py:0
+msgid "partial invoice"
+msgstr "Teilrechnung"
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_move.py:0
+msgid "self-billing invoice"
+msgstr "Gutschriftverfahren"
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_move.py:0
+msgid "subsequent credit"
+msgstr "Nachentlastung"
+
+#. module: l10n_at_ebinterface
+#. odoo-python
+#: code:addons/l10n_at_ebinterface/models/account_move.py:0
+msgid "subsequent debit"
+msgstr "Nachbelastung"
